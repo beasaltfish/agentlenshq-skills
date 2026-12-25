@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidelines for maintaining skills in `agentlenshq/open-source-ai-skills`:
+Guidelines for maintaining skills in `beasaltfish/open-source-ai-skills`:
 
 - Keep `skills/agentlenshq-api/SKILL.md` as the single source of truth for MCP tool names, REST endpoints, exact enums, and credit-saving rules.
 - Workflow skills should reference `agentlenshq-api` instead of duplicating full enum tables.

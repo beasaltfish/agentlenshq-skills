@@ -5,7 +5,7 @@ Open-source AI ecosystem intelligence skills powered by [AgentLensHQ](https://ag
 ## Install
 
 ```bash
-npx skills add agentlenshq/open-source-ai-skills
+npx skills add beasaltfish/open-source-ai-skills
 ```
 
 ## Optional: Connect Remote MCP
