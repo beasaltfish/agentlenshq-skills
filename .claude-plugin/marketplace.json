@@ -1,0 +1,27 @@
+{
+  "name": "open-source-ai-skills",
+  "owner": {
+    "name": "AgentLensHQ",
+    "url": "https://agentlenshq.com"
+  },
+  "metadata": {
+    "description": "Open-source AI ecosystem intelligence skills powered by AgentLensHQ Remote MCP and REST API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "open-source-ai-skills",
+      "description": "1 data-layer skill (agentlenshq-api) + 6 workflow skills for tracking trending AI repos, finding open-source alternatives, repo due diligence, lab signal resonance, frontier lab tracking, and landscape comparisons.",
+      "source": "./",
+      "skills": [
+        "./skills/agentlenshq-api",
+        "./skills/ai-oss-trend-radar",
+        "./skills/oss-alternative-finder",
+        "./skills/github-repo-due-diligence",
+        "./skills/ai-signal-resonance",
+        "./skills/frontier-lab-tracker",
+        "./skills/oss-landscape-comparison"
+      ]
+    }
+  ]
+}
