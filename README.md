@@ -1,5 +1,7 @@
 # open-source-ai-skills
 
+[![AgentLensHQ MCP connector - tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.agentlenshq.api/agent-lens-hq/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentlenshq.api/agent-lens-hq)
+
 Open-source AI ecosystem intelligence skills powered by [AgentLensHQ](https://agentlenshq.com).
 
 ## Install
