@@ -4,6 +4,19 @@
 
 Open-source AI ecosystem intelligence skills powered by [AgentLensHQ](https://agentlenshq.com).
 
+![Demo: Compare stablyai/orca, ccch1mneyyy/dsh-Go, and pingdotgg/t3code with AgentLensHQ](assets/demo.gif)
+
+<details>
+<summary>Sample Markdown output (live snapshot, 2026-12-26, 0 credits)</summary>
+
+| Repository | Stars | 7d Pace | Forks | Language | License | X-Large Rank |
+| :--- | ---: | ---: | ---: | :--- | :--- | :--- |
+| `stablyai/orca` | 214,526 | +2,718/day | 13,973 | TypeScript | MIT | #1 · 1d (2026-12-26) |
+| `ccch1mneyyy/dsh-Go` | 79,147 | +2,075/day | 3,290 | Dart | AGPL-3.0 | #2 · 1d (2026-12-26) |
+| `pingdotgg/t3code` | 112,873 | +1,078/day | 18,565 | TypeScript | MIT | #3 · 7d (2026-12-15) |
+
+</details>
+
 ## Install
 
 ```bash
