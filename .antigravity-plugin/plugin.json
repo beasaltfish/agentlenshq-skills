@@ -1,0 +1,13 @@
+{
+  "name": "agentlenshq",
+  "displayName": "AgentLensHQ",
+  "version": "1.0.0",
+  "description": "Open-source AI ecosystem intelligence skills powered by AgentLensHQ Remote MCP and REST API.",
+  "author": {
+    "name": "AgentLensHQ",
+    "url": "https://agentlenshq.com"
+  },
+  "homepage": "https://agentlenshq.com",
+  "repository": "https://github.com/beasaltfish/open-source-ai-skills",
+  "license": "MIT"
+}
