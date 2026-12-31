@@ -1,4 +1,4 @@
-# open-source-ai-skills
+# agentlenshq-skills
 
 [![AgentLensHQ MCP connector - tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.agentlenshq.api/agent-lens-hq/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentlenshq.api/agent-lens-hq)
 
@@ -25,7 +25,7 @@ Give your AI coding agent live GitHub star velocity, semantic repo discovery, an
 Install the skills into your coding agent:
 
 ```bash
-npx skills add beasaltfish/open-source-ai-skills
+npx skills add beasaltfish/agentlenshq-skills
 ```
 
 > **Zero-config start:** 7 of 8 tools cost **0 credits** and require **no API key**. Even without connecting Remote MCP, every skill works out of the box via the public REST API fallback.

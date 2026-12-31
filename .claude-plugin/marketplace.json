@@ -1,5 +1,5 @@
 {
-  "name": "open-source-ai-skills",
+  "name": "agentlenshq-skills",
   "owner": {
     "name": "AgentLensHQ",
     "url": "https://agentlenshq.com"
@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "open-source-ai-skills",
+      "name": "agentlenshq-skills",
       "description": "1 data-layer skill (agentlenshq-api) + 6 workflow skills for tracking trending AI repos, finding open-source alternatives, repo due diligence, lab signal resonance, frontier lab tracking, and landscape comparisons.",
       "source": "./",
       "skills": [
